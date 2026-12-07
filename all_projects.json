@@ -1,0 +1,830 @@
+{
+  "projects": [
+    {
+      "project_id": "P01",
+      "platform": "Kickstarter",
+      "listing": {
+        "title": "Home Harvest",
+        "creator": "Home Harvest",
+        "blurb": "The world's smartest farm. In your home.",
+        "category": "Hardware",
+        "parent_category": "Technology",
+        "location": "York, UK",
+        "staff_pick": true,
+        "image": "img/P01.jpg"
+      },
+      "funding": {
+        "currency": "USD",
+        "goal": 6687,
+        "pledged": 196452,
+        "backers": 410,
+        "percent_funded": 2938,
+        "days_left": 25,
+        "funding_model": "all_or_nothing"
+      },
+      "pitch": {
+        "summary": "Home Harvest is an indoor farming cabinet that grows fresh vegetables and herbs at home. It is aimed at people who want homegrown greens but lack garden space. The tall unit has a glass door and three separately lit growing shelves. A smaller countertop version holds one shelf. Plants grow in pods under built-in lights all year round. The project is run by Home Harvest, based in York, United Kingdom.",
+        "story": [
+          {
+            "heading": "The Problem",
+            "text": "Fresh herbs and salad leaves are some of the most expensive things in a weekly shop, and some of the most wasted. A bag of rocket wilts within days, supermarket basil arrives already tired, and most of it has travelled hundreds of miles. Growing your own sounds like the answer, but it usually needs a garden, decent weather, and the time to water, weed and watch over plants. Most people living in flats or busy households simply do not have those things."
+          },
+          {
+            "heading": "The Outcome",
+            "text": "Home Harvest brings the garden indoors and takes the guesswork out of it. Put a pre-seeded mat on the tray, fill the water tank, choose the crop in the app and close the door. The cabinet then manages the growing for you. According to our testing, some crops are ready to eat in as little as eight days, so a steady supply of microgreens, herbs and salad can sit a few steps from your chopping board all year round."
+          },
+          {
+            "heading": "How It Works",
+            "text": "Inside the enclosed, climate-controlled cabinet, full-spectrum LED lights replace the sun. Watering, temperature, humidity and airflow are all automatic. An HD camera, a circulation fan and onboard sensors keep watch over conditions and adjust them as plants grow. Because the growing space is sealed, the system works the same in a dark winter kitchen as it does in summer, and the plants are protected from pets, pests and draughts."
+          },
+          {
+            "heading": "What Makes It Different",
+            "text": "Most countertop gardens are a lamp over a pot. Home Harvest is a complete growing environment with sensing, climate control and a camera in one appliance. It uses soil-free mats, so there is no mess, but it does not lock you in: you can use your own seeds and growing media whenever you like. The design has been tested for more than a year in homes, restaurants and schools."
+          },
+          {
+            "heading": "The App",
+            "text": "The Home Harvest app shows what is happening inside the cabinet in real time. It sends reminders when a tray is ready to harvest and suggests recipes for what you have grown. If you go away, Holiday Mode slows growth so nothing goes to waste while you are gone. Everything can also run without touching your phone once a crop is started."
+          },
+          {
+            "heading": "Your Health Companion",
+            "text": "Choose the wellness goals that matter to you and the Health Companion suggests crops and recipes to match. It is a guide to eating more fresh greens, not medical advice, and it is entirely optional."
+          },
+          {
+            "heading": "The Seed Universe",
+            "text": "At launch the catalogue includes more than 38 crop varieties and eight curated mixes, from peppery microgreens to basil, coriander and salad leaves. Pre-seeded mats are an ongoing consumable, and you can switch to your own seeds at any time."
+          },
+          {
+            "heading": "Two Models. Six Colours.",
+            "text": "Harvest One has a single tray and suits one or two people. It measures 36.4 x 31.3 x 42 cm and draws about 25 W. Harvest Three shares the same footprint but stands 81.3 cm tall, with three trays and a 3.5-litre water tank for households of three to five. Both come in six colours to fit different kitchens."
+          },
+          {
+            "heading": "The Team",
+            "text": "We are a small UK team of engineers and designers based in York. This is our first Kickstarter. Alongside home testing, a solar-powered prototype crossed the Pacific with two ocean rowers, supplying fresh greens over more than 8,000 nautical miles."
+          },
+          {
+            "heading": "Timeline",
+            "text": "The design is locked. Backer funding pays for tooling, certification and volume manufacturing, which is scheduled to start in December. First deliveries are estimated for February 2027. We will share photos and progress from the factory in regular backer updates."
+          }
+        ],
+        "story_word_count": 601
+      },
+      "rewards": [
+        {
+          "title": "Harvest One - VIP deal",
+          "price_usd": 278,
+          "includes": "One Harvest One, colour chosen after the campaign. 40% off retail.",
+          "estimated_delivery": "2027-02"
+        },
+        {
+          "title": "Harvest One - Super early bird",
+          "price_usd": 331,
+          "includes": "One Harvest One. 29% off retail.",
+          "estimated_delivery": "2027-02"
+        },
+        {
+          "title": "Harvest Three - VIP deal",
+          "price_usd": 358,
+          "includes": "One Harvest Three, colour chosen after the campaign. 40% off retail.",
+          "estimated_delivery": "2027-02"
+        },
+        {
+          "title": "Harvest Three - Super early bird",
+          "price_usd": 398,
+          "includes": "One Harvest Three. 33% off retail.",
+          "estimated_delivery": "2027-02"
+        },
+        {
+          "title": "Harvest Three - Kickstarter deal",
+          "price_usd": 531,
+          "includes": "One Harvest Three at the standard campaign price. 11% off retail.",
+          "estimated_delivery": "2027-02"
+        }
+      ],
+      "risks_and_challenges": "Manufacturing always brings challenges, but we have reduced the risk in several ways. We have built and thoroughly tested multiple prototypes across all four seasons, so the growing system works in both summer heat and winter darkness. We are working with experienced, reliable suppliers, and the design has been kept mechanically simple so there are fewer parts that can fail. Our biggest remaining challenge is scale: tooling, certification and logistics for volume production. That is exactly what this campaign funds. If anything affects the February 2027 delivery estimate, we will tell backers promptly through updates and explain the new schedule."
+    },
+    {
+      "project_id": "P02",
+      "platform": "Kickstarter",
+      "listing": {
+        "title": "World's First AI Electric Screwdriver With Eyes And Brain",
+        "creator": "Arrowmax",
+        "blurb": "No more guesswork! The AI screwdriver reads the screw, lights the right bit, and locks in safe torque - Unlock a new way of working.",
+        "category": "Gadgets",
+        "parent_category": "Technology",
+        "location": "Kowloon, Hong Kong",
+        "staff_pick": true,
+        "image": "img/P02.jpg"
+      },
+      "funding": {
+        "currency": "USD",
+        "goal": 11476,
+        "pledged": 94065,
+        "backers": 562,
+        "percent_funded": 820,
+        "days_left": 40,
+        "funding_model": "all_or_nothing"
+      },
+      "pitch": {
+        "summary": "The Arrowspace S1 is a pen-sized electric screwdriver with a built-in camera that recognises screws. It is aimed at people who repair electronics and often pick the wrong bit or overtighten. The tool identifies the screw, lights up the matching bit in its storage case, and locks in a safe torque. A companion phone app shows the current settings. The project is run by Arrowmax, based in Kowloon, Hong Kong.",
+        "story": [
+          {
+            "heading": "See the Screw. The Right Bit Lights Up.",
+            "text": "S1 is a precision electric screwdriver that brings industrial-grade visual recognition to the workbench. Point it at a screw and it identifies the drive type and size by sight, sets a safe torque range automatically, and lights up the exact bit you need in its matching storage case. It does not just add power to a screwdriver. It changes the whole repair workflow, from finding the bit to finishing the job."
+          },
+          {
+            "heading": "Why We Built S1",
+            "text": "One wrong bit can ruin a repair. The screw head strips, removing it becomes a new problem, and a five-minute fix becomes a broken device. Glasses, drones, laptops and game consoles use screws smaller than a grain of rice. They are hard to see, let alone identify. Is it PH000 or PH00, T5 or T6? Bits are labelled, screws are not, so most people try one bit after another and hope. Then they dig through a case where the tips are hidden from view."
+          },
+          {
+            "heading": "Smart Scan, Instant Guidance",
+            "text": "Repair veterans read a screw at a glance after years of practice. We trained S1 on tens of thousands of real repair photos to give everyone that skill. Hold the camera over the screw and the AI identifies its type and size with no manual selection. The result goes to the Smart Case: the screw profile appears on screen and the matching bit slot lights up."
+          },
+          {
+            "heading": "A Physical Focus Probe",
+            "text": "Tiny screws leave no room for blur. Even one millimetre off and recognition fails. A precision contact probe on the back of the screwdriver rests on the screw and locks the camera at a fixed working distance, so every image is sharp and every reading is consistent."
+          },
+          {
+            "heading": "Companion App",
+            "text": "The free app lets you customise torque for each of the four modes, from 0.5 to 10 kgf·cm. It also shows the actual image from the HD camera with the recognised drive type, size and recommended bit, so you see exactly what S1 sees."
+          },
+          {
+            "heading": "Smart Case",
+            "text": "The storage case has a built-in colour display and LED indicators for every slot. Once a screw is identified, the right bit lights up and you reach straight for it. The frame is CNC-machined from aerospace-grade aluminium and built for daily use."
+          },
+          {
+            "heading": "Power and Safety",
+            "text": "S1 delivers 1 to 10 kgf·cm of electric torque, among the most powerful precision screwdrivers of its size, for RC builders, model makers and electronics technicians. Auto Torque Assist is on by default and matches a safe torque to the identified screw to protect delicate parts. An OLED display shows torque level, direction and battery. When more force is needed, a patented dual-mode design switches to manual turning rated up to 30 kgf·cm."
+          },
+          {
+            "heading": "In the Box",
+            "text": "S1 comes with 52 hardened S2 steel bits, a magnetic bit holder and USB-C fast charging that fills the battery in about 70 minutes. An angle attachment and a magnetic workpad are available as optional add-ons."
+          },
+          {
+            "heading": "Who It's For",
+            "text": "S1 is built for anyone who works with small screws: phone and laptop repairers, drone pilots, RC builders, scale model makers, watch and glasses enthusiasts and hardware tinkerers. Beginners get a safe starting torque and clear guidance, while experienced technicians get speed, a tidy workflow and fewer stripped screws on delicate devices."
+          },
+          {
+            "heading": "About Us",
+            "text": "Arrowspace is a new intelligent-tool brand from the team behind Arrowmax in Hong Kong. We have launched several precision-tool projects on Kickstarter and delivered them worldwide, building experience in design, engineering, manufacturing and fulfilment. Engineering drawings for S1 are finalised, and rewards are expected to ship in April 2027 by air freight."
+          }
+        ],
+        "story_word_count": 602
+      },
+      "rewards": [
+        {
+          "title": "S1 Standalone Version x1",
+          "price_usd": 79,
+          "includes": "S1 core screwdriver with camera, focus probe, AI recognition and auto torque. No smart case.",
+          "estimated_delivery": "2027-04"
+        },
+        {
+          "title": "Early Bird: S1 x1",
+          "price_usd": 129,
+          "includes": "One S1 with smart case and 52-bit set. Limited quantity.",
+          "estimated_delivery": "2027-04"
+        },
+        {
+          "title": "KS Special: S1 x1",
+          "price_usd": 149,
+          "includes": "One S1 with smart case and 52-bit set.",
+          "estimated_delivery": "2027-04"
+        },
+        {
+          "title": "Family / Pro Pack: S1 x2",
+          "price_usd": 239,
+          "includes": "Two complete S1 sets.",
+          "estimated_delivery": "2027-04"
+        },
+        {
+          "title": "Family / Pro Pack: S1 x3",
+          "price_usd": 340,
+          "includes": "Three complete S1 sets.",
+          "estimated_delivery": "2027-04"
+        }
+      ],
+      "risks_and_challenges": "We have launched and delivered several products on Kickstarter before, and that experience has prepared us for this project. Every component is tested under demanding conditions before mass production, which takes time and money but protects quality. The main risk we foresee is a short delivery delay if the campaign greatly exceeds its funding goal and production must be scaled up. We have built extra time into the schedule and will keep backers informed of any change. The photos show functional prototypes, so small design or dimension changes may happen during mass production to improve the final product."
+    },
+    {
+      "project_id": "P03",
+      "platform": "Kickstarter",
+      "listing": {
+        "title": "DogVibe: The Smart Dog Training Collar for Off-Leash Freedom",
+        "creator": "DogVibe",
+        "blurb": "A smart training system that detects leash pulling, sets virtual proximity fences, and runs from an app on your phone. No subscription.",
+        "category": "Hardware",
+        "parent_category": "Technology",
+        "location": "Austin, TX",
+        "staff_pick": true,
+        "image": "img/P03.jpg"
+      },
+      "funding": {
+        "currency": "USD",
+        "goal": 20000,
+        "pledged": 522341,
+        "backers": 1555,
+        "percent_funded": 2612,
+        "days_left": 4,
+        "funding_model": "all_or_nothing"
+      },
+      "pitch": {
+        "summary": "DogVibe is a smart training collar system that helps owners gradually train their dogs for walks off the leash. It is aimed at owners struggling with leash pulling, poor recall, or excessive barking. Clip-on modules give a tone, vibration and optional static correction, a remote sets moving virtual fences, and a phone app guides training without any subscription. The project is run by DogVibe, based in Austin, Texas, United States.",
+        "story": [
+          {
+            "heading": "One System. One Language Your Dog Can Understand.",
+            "text": "DogVibe brings smart training tools, guided lessons and everyday control together in one connected system. From leash pulling and recall to off-leash boundaries and barking, it gives you one consistent way to communicate with your dog. Everyday training builds into something bigger: more trust, more confidence and more freedom together."
+          },
+          {
+            "heading": "You've Tried Training. So Why Are the Same Problems Still There?",
+            "text": "You may have watched the videos, changed equipment or worked with a trainer, yet progress still feels inconsistent. One technique says one thing, another says something different. Your timing changes, your signals change, and what worked yesterday stops working today. To you the changes seem small. To your dog, the rules keep changing."
+          },
+          {
+            "heading": "1. The DogVibe Collar Unit",
+            "text": "The core unit clips onto the collar your dog already wears and is designed to be worn all day. It communicates with an ultrasonic tone and vibration, has a dedicated recall tone, detects barking and includes a night light. It is fully waterproof, lasts about two weeks per charge and charges by USB-C."
+          },
+          {
+            "heading": "2. Leash Module",
+            "text": "The leash module clips between collar and leash. The moment your dog pulls, the collar responds automatically, with perfect timing, on every walk. You choose how much pull triggers a correction and whether it builds gradually or fires immediately. It works with any size of dog and needs no remote."
+          },
+          {
+            "heading": "3. Long-Range Remote",
+            "text": "When you need to reach your dog at a distance, the remote covers three-quarters of a mile. It also enables Proximity Mode, a virtual boundary from 5 to 200 feet that moves with you. Put the remote down and it becomes a fixed zone instead, useful at a campsite, in a backyard or at a trailhead."
+          },
+          {
+            "heading": "4. DogVibe App",
+            "text": "Every setting lives in one app, including lock-screen controls, so you can respond without hunting for a remote. One account manages up to four dogs and the whole family can pair their phones. Guided video lessons, based on methods used by professional balanced trainers, take you step by step through loose-leash walking, recall and off-leash trust. There is no subscription."
+          },
+          {
+            "heading": "5. Static Module (Optional)",
+            "text": "Is it a shock collar? Technically yes, but the static module is a separate piece of hardware and completely optional. Every other feature works with or without it. It offers over 100 levels of stimulation, from barely noticeable to a firm pinch, and it fires together with the tone and vibration so it can be phased out over time. Skin-contact sensing tells you in the app whether it is fitted properly."
+          },
+          {
+            "heading": "Quiet the Barking That Doesn't Need to Happen",
+            "text": "The collar recognises your own dog's bark and whining and ignores other noise. You decide in the app how and when it responds. The goal is not a silent dog, but a dog that learns when barking is not needed."
+          },
+          {
+            "heading": "Manufacturing",
+            "text": "We are building DogVibe with a manufacturing partner we have worked with for years, in person and on the factory floor. Prototypes are built and tested, tooling is specified and production is ready to start. Certification, assembly and import remain, with delivery estimated for spring 2027. Backers will receive updates through production, quality control, assembly, packaging and shipping, and final delivery details will be collected in a post-campaign survey."
+          },
+          {
+            "heading": "Why I Built DogVibe",
+            "text": "I got Baloo as a puppy and had no idea what I was doing. Even as VP of Marketing at Woof, maker of the Pupsicle, I struggled with him in the real world. What finally clicked was that training comes down to timing and consistency. DogVibe is the system I wish I had had."
+          }
+        ],
+        "story_word_count": 606
+      },
+      "rewards": [
+        {
+          "title": "VIP - 1 Dog Bundle",
+          "price_usd": 250,
+          "includes": "Collar unit, leash module, static module and long-range remote.",
+          "estimated_delivery": "2027-04"
+        },
+        {
+          "title": "Early Bird - 1 Dog Bundle",
+          "price_usd": 295,
+          "includes": "Collar unit, leash module, static module and remote. 26% off the $400 retail price.",
+          "estimated_delivery": "2027-04"
+        },
+        {
+          "title": "Kickstarter Price - 1 Dog Bundle",
+          "price_usd": 330,
+          "includes": "Complete one-dog system at the standard campaign price.",
+          "estimated_delivery": "2027-04"
+        },
+        {
+          "title": "Early Bird - 2 Dog Bundle",
+          "price_usd": 475,
+          "includes": "Two of each module plus one remote. 40% off retail.",
+          "estimated_delivery": "2027-04"
+        },
+        {
+          "title": "Early Bird - 3 Dog Bundle",
+          "price_usd": 635,
+          "includes": "Three of each module plus one remote. 47% off retail.",
+          "estimated_delivery": "2027-04"
+        }
+      ],
+      "risks_and_challenges": "Building DogVibe means getting several parts to work together reliably. The collar must talk to the app and the remote, the leash module must perform on ordinary walks, and every component must survive dogs that run, roll, swim and jump. We have built and tested working prototypes and visited our manufacturer in person, which removes most of the uncertainty. What we cannot control is certification timing, freight and tariffs, and delays in any of these could affect our spring 2027 shipping date. If anything slips, backers will hear about it from us directly and early, as on every campaign our founder has run."
+    },
+    {
+      "project_id": "P04",
+      "platform": "Kickstarter",
+      "listing": {
+        "title": "Amoeba One: Mini keychain-phone.",
+        "creator": "Amoeba One",
+        "blurb": "Amoeba has a wavy screen, a built-in carabiner, and comes in a variety of fun colors.",
+        "category": "Gadgets",
+        "parent_category": "Technology",
+        "location": "Troy, NY",
+        "staff_pick": true,
+        "image": "img/P04.jpg"
+      },
+      "funding": {
+        "currency": "USD",
+        "goal": 25000,
+        "pledged": 245767,
+        "backers": 2216,
+        "percent_funded": 983,
+        "days_left": 33,
+        "funding_model": "all_or_nothing"
+      },
+      "pitch": {
+        "summary": "Amoeba One is a small phone designed to hang from a keychain. It is aimed at people who want a simple, portable phone that is hard to lose. The device has a wavy-shaped screen, a polished metal frame, and a built-in carabiner for clipping to keys or bags. It comes in several colours, including mint, yellow, and lilac. The project is run by Amoeba One, based in Troy, New York.",
+        "story": [
+          {
+            "heading": "The Phone",
+            "text": "Amoeba One is a keychain phone with a clip-on carabiner and a rotating camera. It is a mini phone for calls, texts, maps, rides, music and banking, with no social feeds. It is small enough to hang from your keys or bag, yet it covers the everyday tasks most people actually need a phone for. Use it as your only phone, or pair it with your main smartphone as a companion when you want a break from the screen."
+          },
+          {
+            "heading": "Why a Keychain Phone?",
+            "text": "Modern smartphones are large, expensive and designed to keep you scrolling. Many people want a way to stay reachable and handle the basics without carrying an endless feed in their pocket. Others want a first phone for a child or a backup for travel and sport. Amoeba One is built for those moments: small, practical, fun to carry and hard to lose."
+          },
+          {
+            "heading": "Colours",
+            "text": "Amoeba One is designed with a Y2K spirit. Each phone has a soft silicone shell, a glass screen and a stainless steel inner core. It comes in five swirl colourways: Mango Orange, Berry Swirl, Cotton Candy, Lagoon Swirl and Lime Soda, as well as other solid colours chosen after the campaign."
+          },
+          {
+            "heading": "Features",
+            "text": "A 360-degree swivelling pop-out camera takes both front and rear photos from a single lens. The built-in carabiner clips to keys, a bag strap or a belt loop and keeps the phone within reach. The wavy screen gives Amoeba its recognisable shape while leaving room for large, easy-to-tap buttons in the interface."
+          },
+          {
+            "heading": "Everyday Use",
+            "text": "Amoeba One works as a first phone or a focused second phone. It runs calls, texts, maps and practical tools, but no social feed apps. Bring your own SIM from more than 100 carriers worldwide, or choose the low-cost Amoeba plan. Parents can set controls, and an SOS function is built in for emergencies."
+          },
+          {
+            "heading": "Under the Hood",
+            "text": "Inside is 4 GB of memory and 32 GB of storage, a 1000 mAh battery, a custom Android-based operating system, a 4G physical SIM slot, Bluetooth, Wi-Fi and USB-C charging. The phone measures about 69 by 51 millimetres, roughly a third of the face of a regular smartphone."
+          },
+          {
+            "heading": "Spiky and Weirdoz",
+            "text": "Spiky Amoeba is the same phone in a spiked silicone shell. Weirdoz is a surprise colour, with a chance of receiving rare and unreleased Amoebas."
+          },
+          {
+            "heading": "Prices",
+            "text": "Amoeba One is $99 as a Super Early Bird, $110 as an Early Bird and $119 at the campaign price. Every phone comes with its silicone shell, stainless steel core, glass touchscreen and carabiner ring."
+          },
+          {
+            "heading": "Use It Your Way",
+            "text": "Some backers want Amoeba One as their main phone for a calmer daily routine. Others will clip it on for runs, nights out or festivals and leave their smartphone at home. Parents can give it to children as a first phone with simple controls. In every case the idea is the same: stay reachable without being pulled into endless scrolling."
+          },
+          {
+            "heading": "Development, Schedule and Funding",
+            "text": "The campaign runs from October to November 2026. Funding from backers goes towards certification, tooling and the first production run, and phones are scheduled to ship in October 2027. We will share progress through regular updates."
+          },
+          {
+            "heading": "About Amoeba Tech",
+            "text": "Amoeba Tech, Inc. is a small start-up in upstate New York and the maker of Amoeba One. Before launching on Kickstarter we won $10,000 in startup competition funding, were finalists in the New York Business Plan Competition and were awarded a design patent for the device. This is our first product, and we are building it with a community of early supporters who want a simpler way to stay connected."
+          }
+        ],
+        "story_word_count": 600
+      },
+      "rewards": [
+        {
+          "title": "Random Color",
+          "price_usd": 99,
+          "includes": "One Amoeba One in a random colour.",
+          "estimated_delivery": "2027-10"
+        },
+        {
+          "title": "Early Bird",
+          "price_usd": 110,
+          "includes": "One Amoeba One in your chosen colour.",
+          "estimated_delivery": "2027-10"
+        },
+        {
+          "title": "Amoeba One",
+          "price_usd": 119,
+          "includes": "One Amoeba One at the campaign price, colour of your choice.",
+          "estimated_delivery": "2027-10"
+        },
+        {
+          "title": "Weirdoz",
+          "price_usd": 129,
+          "includes": "One surprise colour, with a chance of a rare or unreleased Amoeba.",
+          "estimated_delivery": "2027-10"
+        },
+        {
+          "title": "Early Bird 3 Pack",
+          "price_usd": 285,
+          "includes": "Three phones in your chosen colours.",
+          "estimated_delivery": "2027-10"
+        }
+      ],
+      "risks_and_challenges": "This is our first hardware product, and bringing a phone to market involves several steps outside our full control. The main risks are increases in tariff costs and a longer-than-expected certification process for a device that connects to mobile networks around the world. We are reducing these risks by building a buffer into both our budget and our timeline, which is why we estimate shipping for October 2027. We promise to be fully transparent every step of the way and to share any changes to the schedule with backers as soon as we know about them."
+    },
+    {
+      "project_id": "P05",
+      "platform": "Kickstarter",
+      "listing": {
+        "title": "Await: Digital Ease, Analog Soul. Camera for what matters.",
+        "creator": "Rolling Square",
+        "blurb": "A modern camera inspired by film, designed to slow down, capture with intention, and receive meaningful prints at home.",
+        "category": "Camera Equipment",
+        "parent_category": "Technology",
+        "location": "Lugano, Switzerland",
+        "staff_pick": true,
+        "image": "img/P05.jpg"
+      },
+      "funding": {
+        "currency": "USD",
+        "goal": 22408,
+        "pledged": 117561,
+        "backers": 1002,
+        "percent_funded": 525,
+        "days_left": 14,
+        "funding_model": "all_or_nothing"
+      },
+      "pitch": {
+        "summary": "Await is a modern camera inspired by film photography and described as a post-instant camera. It is aimed at people who want fewer, more deliberate photos instead of endless phone snaps. The camera has a translucent body, swappable faceplates and simple controls. Finished rolls are developed in a free app and can be printed and posted for a fee. The project is run by Rolling Square, based in Lugano, Switzerland.",
+        "story": [
+          {
+            "heading": "A Camera for What Matters",
+            "text": "Await is a film-inspired digital camera that turns moments into meaningful prints through its app. Inspired by retro tech toys and pop icons of the 1990s, it reimagines the classic camera to make photography playful and intentional again. It blends translucent plastic, exposed internals and one button that does one thing, because a camera should capture the moment, not take you out of it."
+          },
+          {
+            "heading": "Memories vs Files",
+            "text": "Photography has become a habit. Phone out, shutter down, swipe up, repeat. We call it documenting our lives, but mostly we are feeding a library nobody opens. A camera roll grows quietly in the cloud, full of near-identical shots no one remembers. Await is the correction. You decide before the shutter, then put the camera down and you are back in the moment."
+          },
+          {
+            "heading": "How It Works",
+            "text": "The camera and app work as one system. Await holds up to three rolls of 24 frames, 72 pictures in total, with no screen to check your shots. When the rolls are full, a sync develops every roll through our vintage-inspired filter, empties the camera and frees it for the next session."
+          },
+          {
+            "heading": "The Await Look",
+            "text": "The Await filter is the result of an extensive study of vintage photographs and film. It has been tested across thousands of pictures in sunlight, shade and low light, with and without flash, so every frame carries the honesty of analog imagery in a consistent digital signature."
+          },
+          {
+            "heading": "Prints Worth Waiting For",
+            "text": "A photograph is not finished until it lives outside the screen. We work with trusted print partners to deliver your favourite frames to your door on premium paper. In Automatic mode each synced roll is queued and printed 24 hours later at $8.99 plus delivery, with time to skip any roll. In Manual mode nothing prints unless you choose, at $9.99 per roll plus delivery."
+          },
+          {
+            "heading": "Print Formats",
+            "text": "Await prints measure 150 by 100 millimetres, the same 6 by 4 inch size as classic 35mm lab prints, and larger than Instax or Polaroid instant photos."
+          },
+          {
+            "heading": "Why Fewer Photos?",
+            "text": "We shot hundreds of frames with Await ourselves while developing it. Knowing each roll had only 24 shots made us slow down, choose our moments and enjoy them more. The finite roll and the wait for prints are not limitations to fix. They are the point of the camera, and they turn ordinary days into albums people actually look at."
+          },
+          {
+            "heading": "Free App, No Subscription",
+            "text": "The Await app for iOS and Android is free. Develop, manage and keep your rolls in your gallery with no fees. You can also connect the camera to a computer and download unfiltered originals."
+          },
+          {
+            "heading": "Camera Anatomy",
+            "text": "Await has a shutter button, a function button for flash and timer, an optical viewfinder, and a small OLED screen showing battery, timer, flash, rolls and shots left. Inside is an 8-megapixel Sony sensor with a fixed f/2.0 lens and a true xenon flash, the same technology used in classic film cameras. It charges by USB-C and has a tripod thread."
+          },
+          {
+            "heading": "Pocketable by Design",
+            "text": "At 98 by 68 by 15 millimetres and 93 grams, Await is only slightly larger than a credit card. Magnetic faceplates swap in seconds, so you can change its colour, and wrist and neck straps keep it within reach."
+          },
+          {
+            "heading": "About Rolling Square",
+            "text": "We are Rolling Square, a Swiss team solving everyday problems through functional, disruptive design, with a strong crowdfunding track record. We unveiled Await at CES in January 2026, gathered feedback and developed it through to launch. Await brings intention, slowness and physicality back to image-making, for a generation rediscovering film-era rituals and craving photography that feels real."
+          }
+        ],
+        "story_word_count": 604
+      },
+      "rewards": [
+        {
+          "title": "Early Bird - Await Solo",
+          "price_usd": 101,
+          "includes": "One Await camera and wrist strap. 31% off the MSRP.",
+          "estimated_delivery": "2026-12"
+        },
+        {
+          "title": "Early Bird - Await Full Kit",
+          "price_usd": 113,
+          "includes": "Camera, wrist strap, neck strap and two extra faceplates. 37% off the MSRP.",
+          "estimated_delivery": "2026-12"
+        },
+        {
+          "title": "Kickstarter - Await Solo",
+          "price_usd": 125,
+          "includes": "One Await camera and wrist strap at the campaign price.",
+          "estimated_delivery": "2026-12"
+        },
+        {
+          "title": "Early Bird - x2 Await Full Kit",
+          "price_usd": 204,
+          "includes": "Two full kits, one to share. 43% off the MSRP.",
+          "estimated_delivery": "2026-12"
+        }
+      ],
+      "risks_and_challenges": "Await is a hardware and software project, so the main risks concern production timelines, software stability and logistics. The camera design, electronics and manufacturing partners are in place, and prototypes have been validated through several revisions. FCC, CE and UKCA certifications are in progress. To manage production risk, manufacturing is split into inspected batches. The biggest software challenge is a stable connection between camera and app and reliable roll development, so we are prioritising stability over new features. Customs or shipping disruptions could also cause delays, and we have planned buffer time. If anything changes, we will tell backers clearly and early."
+    },
+    {
+      "project_id": "P06",
+      "platform": "Kickstarter",
+      "listing": {
+        "title": "WUBEN G6 | Ultra Slim Multi-Use Keychain Light",
+        "creator": "WUBEN",
+        "blurb": "500 lm Main Light | 100 lm Side Light | Low-Force Switch | Detachable Blade | Adjustable Clip | Hidden USB Port",
+        "category": "Gadgets",
+        "parent_category": "Technology",
+        "location": "Hong Kong, Hong Kong",
+        "staff_pick": true,
+        "image": "img/P06.jpg"
+      },
+      "funding": {
+        "currency": "USD",
+        "goal": 4462,
+        "pledged": 114294,
+        "backers": 1762,
+        "percent_funded": 2561,
+        "days_left": 27,
+        "funding_model": "all_or_nothing"
+      },
+      "pitch": {
+        "summary": "The WUBEN G6 is an ultra-slim keychain flashlight that combines several everyday tools in one small metal device. It is aimed at people who carry a small light every day and want fewer separate gadgets. It offers a 500-lumen main light, a 100-lumen side light, a low-force switch, a detachable blade, an adjustable clip, and a hidden USB charging port. The project is run by WUBEN, based in Hong Kong.",
+        "story": [
+          {
+            "heading": "Small in Size. Ready for More.",
+            "text": "Many lights are designed for a single purpose. The WUBEN G6 is different. Its compact, slim design opens up more ways to use it, fitting naturally into everyday life and outdoor trips alike. It is light enough to forget on your keys and capable enough to handle a power cut, a campsite or a quick repair. Wherever life takes you, there is a place for the G6."
+          },
+          {
+            "heading": "Powerful Illumination",
+            "text": "The G6 offers adjustable brightness from 1 to 500 lumens and a beam distance of up to 66 metres. Use the lowest setting to read a label in the dark without dazzling anyone, or turn it up for evening walks, home repairs, outdoor adventures and unexpected outages. Few lights this thin offer this much output."
+          },
+          {
+            "heading": "Side Light for Tasks and Signals",
+            "text": "Beyond its main beam, the G6 has practical light at the front. Two 1-watt white LEDs produce 100 lumens for close-up work such as checking gear or fixing something in a tight space. A small red and blue indicator adds even more use: its 2-lumen red light works as a signal, and the indicator also shows the battery status at a glance."
+          },
+          {
+            "heading": "Slim. Slimmer. G6.",
+            "text": "A slim, easy-to-carry body has been at the heart of the G6 from the start. At its narrowest point the light is nearly as thin as a USB connector. It balances everyday usefulness with effortless portability, so it slips into a pocket or onto a key ring without bulk."
+          },
+          {
+            "heading": "Clip It On. Grab It Fast.",
+            "text": "Our earlier light's concealed, three-way rotating clip became one of its most popular features. For the G6 we made it thicker and sturdier with a wider opening, so it attaches more easily to gear and holds more securely. Clip it on, adjust the angle and keep the light exactly where you need it."
+          },
+          {
+            "heading": "Detachable Mini Knife",
+            "text": "On the side opposite the clip sits a compact folding blade for opening parcels, cutting cord or quick campsite jobs. The knife detaches completely, so you can carry the G6 with it as an all-in-one tool, or remove it when you travel or prefer to carry the light alone. We are also exploring more accessory mounts."
+          },
+          {
+            "heading": "Light Touch, Responsive Switch",
+            "text": "The switch responds to a light press with clear tactile feedback, making it simple and intuitive. It keeps working when wet, and even underwater."
+          },
+          {
+            "heading": "Built-In Protection",
+            "text": "The 400 mAh battery is protected against overcharging, over-discharge, overcurrent and short circuits, with electrical insulation as an extra layer. You can keep using the G6 while it charges through its hidden USB port. The side indicator shows the power status so you know when to recharge."
+          },
+          {
+            "heading": "Everyday Uses",
+            "text": "Keep the G6 on your keys for finding things under the car seat, checking a fuse box, walking the dog after dark or reading a menu in a dim restaurant. Take it camping for setting up a tent and cutting cord, or keep one in a bag as a backup during power cuts. Its small size means it is always there when needed."
+          },
+          {
+            "heading": "Keychain Ready",
+            "text": "The spring clip has been tested through more than 100,000 press cycles and supports a 5-kilogram load, giving a secure hold on clothing, backpacks and key rings day after day."
+          },
+          {
+            "heading": "Standard vs Premium",
+            "text": "The two versions are identical except for material. The Standard G6 is CNC-machined from 7075 aerospace-grade aluminium. The Premium G6 is made from stonewashed titanium alloy, which is lighter for its strength and wears in with use. Colour is chosen after the campaign, and rewards are expected to ship in January 2027."
+          }
+        ],
+        "story_word_count": 597
+      },
+      "rewards": [
+        {
+          "title": "WUBEN G6 Standard x1 - Early bird",
+          "price_usd": 30,
+          "includes": "One aluminium G6. Colour and shipping handled in the post-campaign survey.",
+          "estimated_delivery": "2027-01"
+        },
+        {
+          "title": "WUBEN G6 Standard x1",
+          "price_usd": 34,
+          "includes": "One aluminium G6.",
+          "estimated_delivery": "2027-01"
+        },
+        {
+          "title": "WUBEN G6 Standard x2",
+          "price_usd": 66,
+          "includes": "Two aluminium G6 lights.",
+          "estimated_delivery": "2027-01"
+        },
+        {
+          "title": "WUBEN G6 Premium x1 - Early bird",
+          "price_usd": 91,
+          "includes": "One titanium G6.",
+          "estimated_delivery": "2027-01"
+        },
+        {
+          "title": "WUBEN G6 Premium x1",
+          "price_usd": 101,
+          "includes": "One titanium G6.",
+          "estimated_delivery": "2027-01"
+        }
+      ],
+      "risks_and_challenges": "Like any hardware project, the G6 carries some risks. Product development could run into design, quality or testing problems, and manufacturing could face delays, rising costs or supply-chain disruptions that affect delivery. Unexpected expenses could put pressure on cash flow. Shipping, customs and after-sales service can also be difficult to manage across many countries, and competitors may copy the design. To reduce these risks, we test the product carefully, keep a realistic budget, comply with safety and legal requirements, and draw on WUBEN's experience making lights. We will communicate openly with backers so any delay is explained quickly and clearly."
+    },
+    {
+      "project_id": "P07",
+      "platform": "Kickstarter",
+      "listing": {
+        "title": "GhostBed Climate Pro™ - Cooling & Heating Mattress Cover",
+        "creator": "GhostBed",
+        "blurb": "Temperature-controlled sleep, made simpler | Dual-zone cooling and heating system | No subscription required",
+        "category": "Hardware",
+        "parent_category": "Technology",
+        "location": "Plantation, FL",
+        "staff_pick": true,
+        "image": "img/P07.jpg"
+      },
+      "funding": {
+        "currency": "USD",
+        "goal": 25000,
+        "pledged": 691782,
+        "backers": 533,
+        "percent_funded": 2767,
+        "days_left": 11,
+        "funding_model": "all_or_nothing"
+      },
+      "pitch": {
+        "summary": "GhostBed Climate Pro is a water-based mattress cover that cools or heats each side of the bed separately. It is aimed at couples who prefer different sleeping temperatures. A bedside control hub circulates water through the cover, a phone app sets each side and tracks sleep, and a cleaning cycle reduces moisture. It requires no monthly subscription fee. The project is run by GhostBed, based in Plantation, Florida, United States.",
+        "story": [
+          {
+            "heading": "Introducing the GhostBed Climate Pro",
+            "text": "Climate Pro is a cooling and heating mattress cover that lets each person in the bed choose their own temperature. It fits over any mattress up to 17 inches deep and connects to a compact Control Hub beside the bed. Whether you sleep hot, sleep cold, or share a bed with someone who does the opposite, Climate Pro is designed to keep both sides comfortable all night."
+          },
+          {
+            "heading": "Dual-Sided, Multi-Channel Coverage",
+            "text": "The cover is divided into two independent zones. Your partner can set their side warmer or cooler without changing yours. Channels run across the sleeping surface so temperature is even from shoulders to feet, not just in one spot."
+          },
+          {
+            "heading": "Water-Based Cooling That Actually Works",
+            "text": "Unlike air-based systems that simply blow room-temperature air, Climate Pro circulates water through a thin Hydronic Layer in the cover. Water carries heat far more effectively than air, so temperature control is more noticeable and more consistent through the night. No more flipping your pillow to the cool side or kicking off the covers at 2am."
+          },
+          {
+            "heading": "Backed by Decades of Engineering",
+            "text": "Building durable sleep products is not new for GhostBed. With our founder's background in materials science and manufacturing, leak prevention was part of the design from the first sketch. We focused on the construction of the internal channels, connections and seals. No water-based system is invincible, but Climate Pro was engineered to hold up to nightly use."
+          },
+          {
+            "heading": "Built-In Protection: Condensation Guard and Sleep Hygiene",
+            "text": "Condensation Guard works quietly in the background to limit moisture. Sleep Hygiene lets you schedule or start a refresh cycle: hot water at about 131°F circulates while the fan runs for four hours, reducing excess moisture and making the bed less friendly to dust mites, mould and mildew. There is no need to disconnect or drain the system."
+          },
+          {
+            "heading": "App Control With No Subscription",
+            "text": "Set temperatures and schedules from the GhostBed app or directly on the Hub's simple interface. The app also offers wearable-free sleep tracking. There is no subscription and no paid tier."
+          },
+          {
+            "heading": "Where to Put Your Control Hub",
+            "text": "The Hub can sit on a nightstand or the floor, on whichever side of the bed suits your room. The hoses route to one side by default, but you can unzip the cover and switch them. Leave about a foot of space around the Hub for ventilation."
+          },
+          {
+            "heading": "Life With the Climate Pro",
+            "text": "Top up the Hub with distilled water when needed, set your temperature and relax. Because Climate Pro cools your side of the bed rather than the whole room, you can rely less on air conditioning at night. Every system comes with a 30-night home trial and a two-year limited warranty."
+          },
+          {
+            "heading": "How It Compares",
+            "text": "Air-based cooling pads move room-temperature air and struggle to keep up on hot nights. Cooling gels and fabrics stop working once they warm to body heat. Climate Pro actively cools or warms water to the temperature you set and holds it there all night, on each side separately, which is why we believe water is the better approach."
+          },
+          {
+            "heading": "About GhostBed",
+            "text": "GhostBed has spent 25 years engineering cooling sleep products. The company is led by Marc Werner, whose grandfather founded the Werner Ladder Company in the early 1900s. Growing up in the family business taught Marc what it takes to build products that last, not just ones that look good on paper. Our existing fulfilment and customer service operation already handles hundreds of thousands of orders a year, so the infrastructure to deliver Climate Pro is already in place. Rewards are expected to ship between December 2026 and January 2027."
+          }
+        ],
+        "story_word_count": 597
+      },
+      "rewards": [
+        {
+          "title": "Early Bird VIP Special (Twin XL)",
+          "price_usd": 899,
+          "includes": "Climate Pro cover and Control Hub, Twin XL. 40% off the $1,499 MSRP.",
+          "estimated_delivery": "2026-12"
+        },
+        {
+          "title": "Early Bird VIP Special (Queen)",
+          "price_usd": 999,
+          "includes": "Cover and Control Hub, Queen. 37% off the $1,599 MSRP.",
+          "estimated_delivery": "2026-12"
+        },
+        {
+          "title": "Early Bird VIP Special (King)",
+          "price_usd": 1299,
+          "includes": "Cover and Control Hub, King. 35% off the $1,999 MSRP.",
+          "estimated_delivery": "2026-12"
+        },
+        {
+          "title": "Early Bird VIP Special (Split King)",
+          "price_usd": 1798,
+          "includes": "Two Twin XL covers and two Control Hubs. 40% off the $2,998 MSRP.",
+          "estimated_delivery": "2026-12"
+        },
+        {
+          "title": "Kickstarter Special - Package (Queen)",
+          "price_usd": 2999,
+          "includes": "Full Queen sleep set with Luxe Hybrid mattress, protector and pillows. 26% off.",
+          "estimated_delivery": "2026-12"
+        }
+      ],
+      "risks_and_challenges": "Climate Pro is not a concept sketch or an early prototype. It is a finished product from a company that has made sleep products for more than 25 years. Units are currently going through extensive testing to confirm that no final changes are needed before shipping. GhostBed already designs, manufactures and ships sleep products at scale, with a fulfilment and customer service operation that supports hundreds of thousands of orders a year. As with any physical product shipped internationally, customs timing and freight scheduling can vary. We have built buffers into our estimate and will post regular backer updates."
+    },
+    {
+      "project_id": "P08",
+      "platform": "Kickstarter",
+      "listing": {
+        "title": "UniFormation S10: First Automated Desktop Resin 3D Printer",
+        "creator": "UniFormation 3D",
+        "blurb": "Automated Resin Printing & Post-Processing System | Less Resin Contact & Less Mess | Minimal Odor | 10.1\" 16K Resolution | Beginner Friendly",
+        "category": "3D Printing",
+        "parent_category": "Technology",
+        "location": "Hong Kong, Hong Kong",
+        "staff_pick": true,
+        "image": "img/P08.jpg"
+      },
+      "funding": {
+        "currency": "USD",
+        "goal": 50000,
+        "pledged": 643471,
+        "backers": 448,
+        "percent_funded": 1287,
+        "days_left": 37,
+        "funding_model": "all_or_nothing"
+      },
+      "pitch": {
+        "summary": "The UniFormation S10 is a desktop resin 3D printer that automates both printing and post-processing. It is aimed at hobbyists and beginners put off by messy resin handling. The machine reduces direct contact with resin, keeps odour low, and finishes prints with much less manual cleaning work. It uses a 10.1-inch screen with 16K resolution for highly detailed parts. The project is run by UniFormation 3D, based in Hong Kong.",
+        "story": [
+          {
+            "heading": "The Problem With Resin Post-Processing",
+            "text": "Resin 3D printing produces beautifully detailed parts, but every print has to be handled several times before it is finished. You remove the build plate, carry it to a wash station, rinse, drain, dry and cure, often moving sticky resin between machines. Gloves get wet, benches get messy and the smell spreads. For many hobbyists, this clean-up is the reason they stop printing."
+          },
+          {
+            "heading": "The Next-Gen Automated Resin 3D Printer",
+            "text": "UniFormation S10 prints, washes and dries in one enclosed machine. Send a file, then take out a clean print. Your gloves stay dry and there is no wet resin in between. Three independent modules handle printing, washing and drying. Each runs and is serviced on its own, so if one module needs attention the rest keep working, repairs stay small and downtime stays low."
+          },
+          {
+            "heading": "Advanced Two-Stage Washing",
+            "text": "S10 runs two automated wash cycles to thoroughly clean most standard prints. A drainage channel in the wash lid sends excess cleaning solution back into the wash tank, helping prevent drips into the resin vat."
+          },
+          {
+            "heading": "Multi-Sided Drying",
+            "text": "The build plate rotates 270 degrees so warm air at 35 to 45°C reaches several sides of the print. PTC ceramic heating avoids exposed hot elements, and controlled airflow keeps solution away from the vat. Advanced users can adjust wash and dry modes and times to suit each model."
+          },
+          {
+            "heading": "Minimal Odour",
+            "text": "An enclosed purification system with carbon filtration keeps smells to a minimum for a cleaner, safer workspace. For extra ventilation, print an adapter from our model library and connect an external exhaust hose."
+          },
+          {
+            "heading": "Print Stable, Print Confident",
+            "text": "Pressure sensors detect foreign objects as small as one millimetre before they ruin a batch. A C5 ball screw reduces backlash for steadier layers, and the printer runs smoothly even in a cold room. The 10.1-inch 16K screen delivers fine detail for miniatures and functional parts."
+          },
+          {
+            "heading": "Ready Out of the Box",
+            "text": "New slicing software includes five preset resin profiles, so beginners can select a resin and print without manual tuning. S10 also works with Chitu and Lychee slicers. Our UniGalix library offers more than 100 free models, and creators can upload their own designs and earn from downloads. A foldable curing module completes the workflow in one machine."
+          },
+          {
+            "heading": "Scale Up With the Fluid Hub",
+            "text": "For studios and print farms, one Fluid Hub connects up to three S10 printers and washes two at once. Its two-stage system uses older solution for the rough wash and fresh solution for the final rinse, extending solution life by about 15 percent and freeing time for design and customer orders."
+          },
+          {
+            "heading": "Save Money, Get Time Back",
+            "text": "Consider a studio running three S10 printers with one Fluid Hub, printing nine batches a day for 26 days a month. Compared with a traditional workflow where every batch needs hands-on washing, draining and drying, our estimate is about $456 saved each month, or $5,472 a year, from reduced labour alone."
+          },
+          {
+            "heading": "Who It's For",
+            "text": "S10 suits beginners who want resin detail without the mess, hobbyists printing miniatures and models, and small studios, dental professionals and print farms that need repeatable results with less hands-on time."
+          },
+          {
+            "heading": "About UniFormation",
+            "text": "Founded in 2021, UniFormation makes resin printing simpler. From the GK1 to the GK3 series, we have built printers by listening to our community, and S10 is the next step. Tooling and several rounds of pilot production are complete, with quality checks on incoming parts, on the line and on every finished machine. After a final pre-production batch, first orders are scheduled to ship in March 2027 from local warehouses in major regions."
+          }
+        ],
+        "story_word_count": 596
+      },
+      "rewards": [
+        {
+          "title": "S10 Single Unit - Formnext Special",
+          "price_usd": 904,
+          "includes": "One S10 printer with toolkit and spare accessories. $400 off the $1,299 MSRP.",
+          "estimated_delivery": "2027-03"
+        },
+        {
+          "title": "S10 Single Unit - Kickstarter Special",
+          "price_usd": 1005,
+          "includes": "One S10 printer with toolkit and spare accessories. 1-year warranty.",
+          "estimated_delivery": "2027-03"
+        },
+        {
+          "title": "S10 Starter Bundle",
+          "price_usd": 1104,
+          "includes": "S10 printer, curing module, painting kit and 2 kg of resin.",
+          "estimated_delivery": "2027-03"
+        },
+        {
+          "title": "S10 Best Value Pack",
+          "price_usd": 1406,
+          "includes": "S10 printer, Fluid Hub and 2 kg of resin.",
+          "estimated_delivery": "2027-03"
+        },
+        {
+          "title": "S10 Business Pack",
+          "price_usd": 3324,
+          "includes": "Three S10 printers and one Fluid Hub for studios and print farms.",
+          "estimated_delivery": "2027-03"
+        }
+      ],
+      "risks_and_challenges": "These are the risks we see. S10 combines printing, washing and drying in one machine, so assembly is more complex than a standard resin printer. We have completed several prototype generations and trial production runs to validate the process, and if any stage slips we will share a revised timeline early. CE, FCC, RoHS and UKCA certifications are in progress, and units ship only once certified. Hollow prints may trap cleaning fluid and need a quick manual rinse, which the manual explains. Shipping costs and duties vary by region, and part of the budget is held as a contingency reserve."
+    }
+  ]
+}
